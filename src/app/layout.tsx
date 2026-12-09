@@ -1,4 +1,5 @@
 import "./globals.css";
+import Navbar from "@/components/Navbar/navbar";
 
 export const metadata = {
   title: 'Next.js',
@@ -21,7 +22,10 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <Navbar />
+        {children}
+      </body>
     </html>
   )
 }

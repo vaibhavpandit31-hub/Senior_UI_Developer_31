@@ -1,16 +1,25 @@
+import GraphQLQuery from "@/components/GraphQLQuery/graphQLQuery";
+import Posts from "@/components/Posts/posts";
+import Sample from "@/components/Sample/sample";
 
-import Image from "next/image";
-import Home from "../pages/Home";
+const continentsQuery = `
+  query Continents {
+    continents {
+      code
+      name
+    }
+  }
+`;
 
-
-export default function App() {
-
+export default function HomePage() {
   return (
-    <div>
-      
-
-      <Home />
-     
-    </div>
+    <>
+      <Posts />
+      <GraphQLQuery
+        endpoint="https://countries.trevorblades.com/"
+        query={continentsQuery}
+      />
+      <Sample />
+    </>
   );
 }

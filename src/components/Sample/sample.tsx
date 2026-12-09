@@ -13,12 +13,12 @@ export default function Sample() {
     }
     const numberInput = useNumberInput();
     return (
-        <><div>
+        <><div className="text-center">
             <h1>Welcome Pune </h1>
             <button onClick={toggle} className={styles.btnName}>Toggle</button>
             {isToggled ? <p>Yes</p> : <p>No</p>}
         </div>
-        <div>
+        <div className={styles.inputContainer}>
                 <input
                     type="text"
                     value={numberInput.value}

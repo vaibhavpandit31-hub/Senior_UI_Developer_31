@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useEffect, useState } from 'react';
 import useGridData from '@/hooks/useGridData';
 import styles from './grid.module.css';
